@@ -47,7 +47,7 @@
 | --- | --- | --- |
 | [HW0](/assets/pdf/hw0.pdf) | 4 Νοεμβρίου 23:59 | [Invite](https://hw.uoa.gr/courses/progintro/assignments/hw0-2026/accept) |
 | [HW1](/assets/pdf/hw1.pdf) | 2 Δεκεμβρίου 23:59 | [Invite](https://hw.uoa.gr/courses/progintro/assignments/hw1-2026/accept) |
-| HW2 | 23 Δεκεμβρίου 23:59 | TBD |
+| [HW2](/assets/pdf/hw2.pdf) | 23 Δεκεμβρίου 23:59 | [Invite](https://hw.uoa.gr/courses/progintro/assignments/hw2-2026/accept) |
 | HW3 | 15 Ιανουαρίου 23:59 | TBD |
 
 ## Εξετάσεις
