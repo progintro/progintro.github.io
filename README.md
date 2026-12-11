@@ -181,6 +181,7 @@
 
 ## Προηγούμενα Διαγωνίσματα
 
+1. [Πρόοδος 2026](/exams/2026/progintro-midterm-dec-26.pdf)
 1. [Επαναληπτική Εξεταστική 2026](/exams/2026/progintro-exam-sep-26.pdf)
 1. [Επί Πτυχίω Εξεταστική 2026](/exams/2026/progintro-exam-jun-26.pdf)
 1. [Χειμερινή Εξεταστική 2026](/exams/2026/progintro-exam-jan-26.pdf)
