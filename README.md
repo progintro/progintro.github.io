@@ -81,6 +81,8 @@
 | 04/12 | Διάλεξη 18: Ταξινόμηση και Δομές | [PDF](/assets/pdf/lec18.pdf) |
 | 07/12 | Διάλεξη 19: Προχωρημένες Δομές και Οργάνωση Κώδικα | [PDF](/assets/pdf/lec19.pdf) |
 | 11/12 | Πρόοδος | [PDF](/exams/2026/progintro-midterm-dec-26.pdf) |
+| 14/12 | Διάλεξη 20: Αυτοαναφορικές Δομές και Λίστες | [PDF](/assets/pdf/lec20.pdf) |
+| 14/12 | Guest Lecture: How to Make? (Πέτρος Πλαστήρας) | [PDF](/assets/pdf/make.pdf) |
 
 * [Κώδικας διαλέξεων](./code.md)
 
