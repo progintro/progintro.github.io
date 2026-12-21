@@ -84,6 +84,7 @@
 | 14/12 | Διάλεξη 20: Αυτοαναφορικές Δομές και Λίστες | [PDF](/assets/pdf/lec20.pdf) |
 | 14/12 | Guest Lecture: How to Make? (Πέτρος Πλαστήρας) | [PDF](/assets/pdf/make.pdf) |
 | 18/12 | Διάλεξη 21: Λίστες και Δέντρα | [PDF](/assets/pdf/lec21.pdf) |
+| 21/12 | Διάλεξη 22: Δέντρα & Αρχεία | [PDF](/assets/pdf/lec22.pdf) |
 
 * [Κώδικας διαλέξεων](./code.md)
 
